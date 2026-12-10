@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-sheriff;
+    background-color: #E1E0DA;
+    margin: 20px;
+    max-width: 900px;
+}
+
+h1 {
+   color: #7B241C;
+}
+
+.stavba {
+   background-color: #E1E0DA;
+   border: 1px solid #7B241C;
+   border-radius: 8px;
+   padding: 20px;
+   margin-bottom: 20px;
+   max-width: 500px;
+}
+
+.stavba h2 {
+  color:  #7B241C;
+  margin-top: 0;
+}
+
+.stavba img {
+  max-width: 100%;
+  height: auto;
+ border-radius: 4px;
+}
+
+nav a{
+  color: #7B241C;
+  font-weight: bold;
+}
