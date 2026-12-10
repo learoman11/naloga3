@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-sheriff;
+    background-color: #E1E0DA;
+    margin: 20px;
+    
+}
+
+h1 {
+   color: #7B241C;
+   text-align: center;
+}
+
+.stavba {
+   background-color: #E1E0DA;
+   border: 1px solid #7B241C;
+   border-radius: 8px;
+   padding: 20px;
+   margin: 0 auto 20px;
+   max-width: 365px;
+}
+
+.stavba h2 {
+  color:  #7B241C;
+  margin-top: 0;
+  text-align: center;
+}
+
+.stavba img {
+  max-width: 100%;
+  height: auto;
+ border-radius: 4px;
+text-align: center;
+}
+
+nav a{
+  color: #7B241C;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
